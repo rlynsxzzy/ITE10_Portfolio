@@ -1,0 +1,64 @@
+/* Background and layout styling */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: url('../images/15.webp') no-repeat center center fixed;
+    background-size: cover;
+    position: relative;
+}
+
+/* Blurred overlay */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    backdrop-filter: blur(5px);
+    background-color: rgba(0, 0, 0, 0.4);
+    z-index: -1;
+}
+/* Message box styling */
+.message-box {
+    background-color: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(5px);
+    margin: 200px auto;
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+    max-width: 500px;
+    width: 100%;
+    left: 15%;
+    transform: translateX(-50%);
+}
+
+.message-box h2 {
+    color: var(--pastel-purple);
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.message-box p {
+    font-size: 16px;
+    color: var(--pastel-rose);
+}
+
+.back-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 25px;
+    background: var(--main-color);
+    color: #fff;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+.back-btn:hover {
+    background: var(--pastel-rose);
+}
+

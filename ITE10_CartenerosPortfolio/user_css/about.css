@@ -1,0 +1,121 @@
+/* ABOUT SECTION STYLING */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: url('../images/15.webp') no-repeat center center fixed;
+    background-size: cover;
+    position: relative;
+}
+
+/* Add a blurred overlay */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    backdrop-filter: blur(5px);
+    background: rgba(0, 0, 0, 0.4);
+    z-index: -1;
+}
+
+#about {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    padding: 100px 10%;
+    gap: 50px;
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+.about-img img {
+    border-radius: 50%;
+    width: 30rem;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3), 0 0 20px var(--pastel-rose);
+    transition: transform 0.5s, box-shadow 0.5s;
+    animation: pulseGlow 3s infinite alternate;
+    cursor: pointer;
+}
+@keyframes pulseGlow {
+    from { box-shadow: 0 0 20px var(--pastel-rose), 0 0 25px var(--pastel-purple); }
+    to { box-shadow: 0 0 25px var(--pastel-rose), 0 0 35px var(--pastel-purple); }
+}
+.about-img img:hover {
+    transform: scale(1.05);
+}
+
+.about-content {
+    max-width: 700px;
+    color: var(--white);
+}
+
+.about-content h2 {
+    font-size: 6rem;
+    margin-bottom: 20px;
+    color: var(--pastel-rose);
+}
+
+.about-content h2 span {
+    color: var(--main-color);
+}
+
+.about-description {
+    font-size: 1.8rem;
+    line-height: 1.7;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+.see-more-btn {
+    background-color:var(--pastel-purple);
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    color: #fff;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+.see-more-btn:hover {
+    background-color: #d35400;
+}
+
+/* FOOTER */
+.footer {
+    background: rgba(0, 0, 0, 0.8);
+    padding: 20px;
+    text-align: center;
+    color: #ccc;
+    position: relative;
+}
+
+.footer-socials a {
+    color: #f39c12;
+    margin: 0 10px;
+    font-size: 1.5rem;
+    transition: color 0.3s;
+}
+.footer-socials a:hover {
+    color: #ffffff;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    #about {
+        flex-direction: column;
+        text-align: center;
+        padding: 60px 5%;
+    }
+
+    .about-img img {
+        width: 250px;
+        height: 250px;
+    }
+
+    .about-content {
+        max-width: 90%;
+    }
+}

@@ -1,0 +1,137 @@
+/* Background and general style */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: url('../images/15.webp') no-repeat center center fixed;
+    background-size: cover;
+    backdrop-filter: blur(5px);
+}
+
+/* Blurred overlay */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    backdrop-filter: blur(5px);
+    background-color: rgba(0, 0, 0, 0.4);
+    z-index: -1;
+}
+
+/* Section Styling */
+#contact {
+    margin: 80px auto;
+    padding: 50px 20px;
+    max-width: 800px;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.7);
+}
+
+#contact .heading {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    color: var(--pastel-rose);
+}
+
+#contact .heading span {
+    color: var(--pastel-purple);
+}
+
+/* Contact Info */
+.contact-info p {
+    text-align: center;
+    margin: 10px 0;
+    font-size: 1.1rem;
+}
+
+.contact-info i {
+    margin-right: 10px;
+    color: var(--main-color);
+}
+
+.contact-info a {
+    color: var(--pastel-mint);
+    text-decoration: none;
+}
+
+.contact-info a:hover {
+    text-decoration: underline;
+    color: var(--pastel-blue);
+}
+
+/* Form Styling */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    margin-top: 30px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    margin: 10px 0;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    background-color: rgba(255, 255, 255, 0.1);
+    color: #fff;
+    backdrop-filter: blur(4px);
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: var(--white);
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border: 1px solid var(--pastel-rose);
+}
+
+/* Button */
+.contact-form .button {
+    background-color: var(--pastel-yellow);
+    color: #000;
+    padding: 12px 0;
+    font-size: 1rem;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-form .button:hover {
+    background-color: var(--pastel-purple);
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.7);
+    margin-top: 50px;
+}
+
+.footer p {
+    margin: 0;
+    color: #bbb;
+}
+
+.footer-socials {
+    margin-top: 10px;
+}
+
+.footer-socials a {
+    margin: 0 10px;
+    color: #00ffe1;
+    font-size: 1.4rem;
+    transition: 0.3s;
+}
+
+.footer-socials a:hover {
+    color: #ffc107;
+}
